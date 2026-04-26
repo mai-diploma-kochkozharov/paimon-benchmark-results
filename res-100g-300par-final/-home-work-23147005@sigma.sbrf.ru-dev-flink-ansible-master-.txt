@@ -1,0 +1,1 @@
+/home/work/23147005@sigma.sbrf.ru/dev/flink-ansible-master/roles/flink-install/defaults/main.yml

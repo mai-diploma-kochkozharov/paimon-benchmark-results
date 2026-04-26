@@ -1,0 +1,6 @@
+phase,format,item,trial,duration_ms,status
+QUERY,vortex,q94,1,23161,OK
+QUERY,vortex,q95,1,23006,OK
+QUERY,vortex,q96,1,39716,OK
+QUERY,vortex,q97,1,15249,OK
+QUERY,vortex,q99,1,25416,OK

@@ -1,0 +1,232 @@
+phase,format,item,trial,duration_ms,status
+QUERY,parquet,q1,1,18441,OK
+QUERY,parquet,q2,1,16501,OK
+QUERY,parquet,q3,1,18107,OK
+QUERY,parquet,q4,1,52225,OK
+QUERY,parquet,q5,1,23846,OK
+QUERY,parquet,q6,1,11697,OK
+QUERY,parquet,q7,1,23148,OK
+QUERY,parquet,q8,1,95872,OK
+QUERY,parquet,q9,1,35343,OK
+QUERY,parquet,q10,1,11696,OK
+QUERY,parquet,q11,1,24490,OK
+QUERY,parquet,q12,1,7682,OK
+QUERY,parquet,q13,1,13028,OK
+QUERY,parquet,q14a,1,38053,OK
+QUERY,parquet,q14b,1,55678,OK
+QUERY,parquet,q15,1,8811,OK
+QUERY,parquet,q16,1,15958,OK
+QUERY,parquet,q17,1,18967,OK
+QUERY,parquet,q18,1,17222,OK
+QUERY,parquet,q19,1,19448,OK
+QUERY,parquet,q20,1,10197,OK
+QUERY,parquet,q21,1,41078,OK
+QUERY,parquet,q22,1,47157,OK
+QUERY,parquet,q23a,1,39953,OK
+QUERY,parquet,q23b,1,46586,OK
+QUERY,parquet,q24a,1,16313,OK
+QUERY,parquet,q24b,1,14669,OK
+QUERY,parquet,q25,1,22613,OK
+QUERY,parquet,q26,1,14237,OK
+QUERY,parquet,q27,1,22047,OK
+QUERY,parquet,q28,1,11764,OK
+QUERY,parquet,q29,1,17672,OK
+QUERY,parquet,q30,1,11024,OK
+QUERY,parquet,q31,1,15640,OK
+QUERY,parquet,q32,1,13928,OK
+QUERY,parquet,q33,1,16301,OK
+QUERY,parquet,q34,1,15588,OK
+QUERY,parquet,q35,1,14823,OK
+QUERY,parquet,q36,1,19260,OK
+QUERY,parquet,q37,1,18580,OK
+QUERY,parquet,q38,1,13665,OK
+QUERY,parquet,q39a,1,44279,OK
+QUERY,parquet,q39b,1,47053,OK
+QUERY,parquet,q40,1,10469,OK
+QUERY,parquet,q41,1,2773,OK
+QUERY,parquet,q42,1,14172,OK
+QUERY,parquet,q43,1,16914,OK
+QUERY,parquet,q44,1,7270,OK
+QUERY,parquet,q45,1,9770,OK
+QUERY,parquet,q46,1,23420,OK
+QUERY,parquet,q47,1,26974,OK
+QUERY,parquet,q48,1,12762,OK
+QUERY,parquet,q49,1,13326,OK
+QUERY,parquet,q50,1,16782,OK
+QUERY,parquet,q51,1,18335,OK
+QUERY,parquet,q52,1,15439,OK
+QUERY,parquet,q53,1,14675,OK
+QUERY,parquet,q54,1,14265,OK
+QUERY,parquet,q55,1,14087,OK
+QUERY,parquet,q56,1,15161,OK
+QUERY,parquet,q57,1,19420,OK
+QUERY,parquet,q58,1,21580,OK
+QUERY,parquet,q59,1,21054,OK
+QUERY,parquet,q60,1,16464,OK
+QUERY,parquet,q61,1,24218,OK
+QUERY,parquet,q62,1,12325,OK
+QUERY,parquet,q63,1,14996,OK
+QUERY,parquet,q64,1,33804,OK
+QUERY,parquet,q65,1,20608,OK
+QUERY,parquet,q66,1,17182,OK
+QUERY,parquet,q67,1,36267,OK
+QUERY,parquet,q68,1,23103,OK
+QUERY,parquet,q69,1,12051,OK
+QUERY,parquet,q70,1,19296,OK
+QUERY,parquet,q71,1,13906,OK
+QUERY,parquet,q72,1,55181,OK
+QUERY,parquet,q73,1,15173,OK
+QUERY,parquet,q74,1,19947,OK
+QUERY,parquet,q75,1,29895,OK
+QUERY,parquet,q76,1,8145,OK
+QUERY,parquet,q77,1,17636,OK
+QUERY,parquet,q78,1,29858,OK
+QUERY,parquet,q79,1,21985,OK
+QUERY,parquet,q80,1,23407,OK
+QUERY,parquet,q81,1,8163,OK
+QUERY,parquet,q82,1,18704,OK
+QUERY,parquet,q83,1,7506,OK
+QUERY,parquet,q84,1,7118,OK
+QUERY,parquet,q85,1,9308,OK
+QUERY,parquet,q86,1,8616,OK
+QUERY,parquet,q87,1,14671,OK
+QUERY,parquet,q88,1,162086,OK
+QUERY,parquet,q89,1,18936,OK
+QUERY,parquet,q90,1,29652,OK
+QUERY,parquet,q91,1,6261,OK
+QUERY,parquet,q92,1,8815,OK
+QUERY,parquet,q93,1,26661,OK
+QUERY,parquet,q94,1,12193,OK
+QUERY,parquet,q95,1,20529,OK
+QUERY,parquet,q96,1,47603,OK
+QUERY,parquet,q97,1,13633,OK
+QUERY,parquet,q98,1,17097,OK
+QUERY,parquet,q99,1,13370,OK
+QUERY,parquet,q1,2,7680,OK
+QUERY,parquet,q2,2,13868,OK
+QUERY,parquet,q3,2,13329,OK
+QUERY,parquet,q4,2,48877,OK
+QUERY,parquet,q5,2,23408,OK
+QUERY,parquet,q6,2,12295,OK
+QUERY,parquet,q7,2,23670,OK
+QUERY,parquet,q8,2,60192,OK
+QUERY,parquet,q9,2,27863,OK
+QUERY,parquet,q10,2,12880,OK
+QUERY,parquet,q11,2,27273,OK
+QUERY,parquet,q12,2,7041,OK
+QUERY,parquet,q13,2,12783,OK
+QUERY,parquet,q14a,2,36858,OK
+QUERY,parquet,q14b,2,62909,OK
+QUERY,parquet,q15,2,9150,OK
+QUERY,parquet,q16,2,17641,OK
+QUERY,parquet,q17,2,20489,OK
+QUERY,parquet,q18,2,21193,OK
+QUERY,parquet,q19,2,18122,OK
+QUERY,parquet,q20,2,9275,OK
+QUERY,parquet,q21,2,38365,OK
+QUERY,parquet,q22,2,48952,OK
+QUERY,parquet,q23a,2,40935,OK
+QUERY,parquet,q23b,2,41812,OK
+QUERY,parquet,q24a,2,17262,FAILED: Failed to fetch next result
+QUERY,parquet,q24b,2,16934,OK
+QUERY,parquet,q25,2,23126,OK
+QUERY,parquet,q26,2,14628,OK
+QUERY,parquet,q27,2,23450,OK
+QUERY,parquet,q28,2,12152,OK
+QUERY,parquet,q29,2,24720,OK
+QUERY,parquet,q30,2,11867,OK
+QUERY,parquet,q31,2,15733,OK
+QUERY,parquet,q32,2,11835,OK
+QUERY,parquet,q33,2,17648,OK
+QUERY,parquet,q34,2,16887,OK
+QUERY,parquet,q35,2,16154,OK
+QUERY,parquet,q36,2,21793,OK
+QUERY,parquet,q37,2,19454,OK
+QUERY,parquet,q38,2,16256,OK
+QUERY,parquet,q39a,2,45444,OK
+QUERY,parquet,q39b,2,43506,OK
+QUERY,parquet,q40,2,11421,OK
+QUERY,parquet,q41,2,2501,OK
+QUERY,parquet,q42,2,15397,OK
+QUERY,parquet,q43,2,16817,OK
+QUERY,parquet,q44,2,30737,FAILED: Failed to fetch next result
+QUERY,parquet,q45,2,9182,OK
+QUERY,parquet,q46,2,24328,OK
+QUERY,parquet,q47,2,29357,OK
+QUERY,parquet,q48,2,12787,OK
+QUERY,parquet,q49,2,15394,OK
+QUERY,parquet,q50,2,16140,OK
+QUERY,parquet,q51,2,19554,OK
+QUERY,parquet,q52,2,14486,OK
+QUERY,parquet,q53,2,16159,OK
+QUERY,parquet,q54,2,16176,OK
+QUERY,parquet,q55,2,13486,OK
+QUERY,parquet,q56,2,21314,OK
+QUERY,parquet,q57,2,22728,OK
+QUERY,parquet,q58,2,31124,OK
+QUERY,parquet,q59,2,26889,OK
+QUERY,parquet,q60,2,16176,OK
+QUERY,parquet,q61,2,30601,OK
+QUERY,parquet,q62,2,11591,OK
+QUERY,parquet,q63,2,16278,OK
+QUERY,parquet,q64,2,37802,OK
+QUERY,parquet,q65,2,19728,OK
+QUERY,parquet,q66,2,20086,OK
+QUERY,parquet,q67,2,47632,OK
+QUERY,parquet,q68,2,23510,OK
+QUERY,parquet,q69,2,13153,OK
+QUERY,parquet,q70,2,20558,OK
+QUERY,parquet,q71,2,18160,OK
+QUERY,parquet,q72,2,49613,OK
+QUERY,parquet,q73,2,15643,OK
+QUERY,parquet,q74,2,14983,FAILED: Failed to fetch next result
+QUERY,parquet,q75,2,40879,OK
+QUERY,parquet,q76,2,8842,OK
+QUERY,parquet,q77,2,19817,OK
+QUERY,parquet,q78,2,39286,OK
+QUERY,parquet,q79,2,21556,OK
+QUERY,parquet,q80,2,26496,OK
+QUERY,parquet,q81,2,8680,OK
+QUERY,parquet,q82,2,21268,OK
+QUERY,parquet,q83,2,8362,OK
+QUERY,parquet,q84,2,7983,OK
+QUERY,parquet,q85,2,11776,OK
+QUERY,parquet,q86,2,10965,OK
+QUERY,parquet,q87,2,7891,FAILED: Failed to fetch next result
+QUERY,parquet,q88,2,603327,FAILED: Failed to fetch next result
+QUERY,parquet,q89,2,601047,FAILED: Failed to fetch next result
+QUERY,parquet,q90,2,601247,FAILED: Failed to fetch next result
+QUERY,parquet,q91,2,601362,FAILED: Failed to fetch next result
+QUERY,parquet,q92,2,600923,FAILED: Failed to fetch next result
+QUERY,parquet,q93,2,600666,FAILED: Failed to fetch next result
+QUERY,parquet,q94,2,601158,FAILED: Failed to fetch next result
+QUERY,parquet,q95,2,601281,FAILED: Failed to fetch next result
+QUERY,parquet,q96,2,600935,FAILED: Failed to fetch next result
+QUERY,parquet,q97,2,601462,FAILED: Failed to fetch next result
+QUERY,parquet,q98,2,600936,FAILED: Failed to fetch next result
+QUERY,parquet,q99,2,601035,FAILED: Failed to fetch next result
+QUERY,parquet,q1,3,601063,FAILED: Failed to fetch next result
+QUERY,parquet,q2,3,601156,FAILED: Failed to fetch next result
+QUERY,parquet,q3,3,600750,FAILED: Failed to fetch next result
+QUERY,parquet,q4,3,602460,FAILED: Failed to fetch next result
+QUERY,parquet,q5,3,602481,FAILED: Failed to fetch next result
+QUERY,parquet,q6,3,601289,FAILED: Failed to fetch next result
+QUERY,parquet,q7,3,601049,FAILED: Failed to fetch next result
+QUERY,parquet,q8,3,603635,FAILED: Failed to fetch next result
+QUERY,parquet,q9,3,601418,FAILED: Failed to fetch next result
+QUERY,parquet,q10,3,601609,FAILED: Failed to fetch next result
+QUERY,parquet,q11,3,601633,FAILED: Failed to fetch next result
+QUERY,parquet,q12,3,600761,FAILED: Failed to fetch next result
+QUERY,parquet,q13,3,601527,FAILED: Failed to fetch next result
+QUERY,parquet,q14a,3,603491,FAILED: Failed to fetch next result
+QUERY,parquet,q14b,3,602681,FAILED: Failed to fetch next result
+QUERY,parquet,q15,3,600842,FAILED: Failed to fetch next result
+QUERY,parquet,q16,3,601231,FAILED: Failed to fetch next result
+QUERY,parquet,q17,3,601449,FAILED: Failed to fetch next result
+QUERY,parquet,q18,3,601562,FAILED: Failed to fetch next result
+QUERY,parquet,q19,3,601156,FAILED: Failed to fetch next result
+QUERY,parquet,q20,3,600915,FAILED: Failed to fetch next result
+QUERY,parquet,q21,3,600897,FAILED: Failed to fetch next result
+QUERY,parquet,q22,3,600696,FAILED: Failed to fetch next result
+QUERY,parquet,q23a,3,601897,FAILED: Failed to fetch next result
+QUERY,parquet,q23b,3,602048,FAILED: Failed to fetch next result
