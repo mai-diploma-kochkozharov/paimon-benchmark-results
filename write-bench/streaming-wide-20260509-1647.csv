@@ -20,6 +20,48 @@ nohup make submit-streaming-writebench \
   UPD JAR x5
 
 
+[ivkochkozharov@lang36.delta.sbrf.ru /home/ivkochkozharov]#  /opt/flink-ivkochkozharov/tpcds-data/mc  ls  -r ozone/paimon-b2c/stream_writebench_orc.db/bench_table/bucket-10/
+[2026-05-09 18:04:26 MSK]  28MiB STANDARD data-471ad278-3d0d-444d-9e1c-09f35cf5aed6-0.orc
+[2026-05-09 18:05:11 MSK]  26MiB STANDARD data-7c58b65a-176a-4131-a475-e16fba20710d-0.orc
+[2026-05-09 18:06:11 MSK]  28MiB STANDARD data-7c58b65a-176a-4131-a475-e16fba20710d-1.orc
+[2026-05-09 18:07:13 MSK]  28MiB STANDARD data-7c58b65a-176a-4131-a475-e16fba20710d-2.orc
+[2026-05-09 18:08:16 MSK]  28MiB STANDARD data-7c58b65a-176a-4131-a475-e16fba20710d-3.orc
+[2026-05-09 18:09:11 MSK]  26MiB STANDARD data-7c58b65a-176a-4131-a475-e16fba20710d-4.orc
+[2026-05-09 18:10:10 MSK]  25MiB STANDARD data-7c58b65a-176a-4131-a475-e16fba20710d-5.orc
+[2026-05-09 18:10:52 MSK]  13MiB STANDARD data-7c58b65a-176a-4131-a475-e16fba20710d-6.orc
+[2026-05-09 18:08:43 MSK]  28MiB STANDARD data-b9765a71-eb5d-44f9-b78d-6e6bda5b0dde-0.orc
+[ivkochkozharov@lang36.delta.sbrf.ru /home/ivkochkozharov]#  /opt/flink-ivkochkozharov/tpcds-data/mc  ls  -r ozone/paimon-b2c/stream_writebench_parquet.db/bench_table/bucket-10/
+[2026-05-09 17:59:49 MSK]  29MiB STANDARD data-14eabf63-bc15-416d-b68f-be20bab23a38-0.parquet
+[2026-05-09 17:55:18 MSK]  28MiB STANDARD data-881608ae-ab18-4ad8-80af-989dda7a4876-0.parquet
+[2026-05-09 17:56:25 MSK]  28MiB STANDARD data-d3e50159-e51e-4fa2-bf8f-2910355e7f16-0.parquet
+[2026-05-09 17:57:26 MSK]  28MiB STANDARD data-d3e50159-e51e-4fa2-bf8f-2910355e7f16-1.parquet
+[2026-05-09 17:58:24 MSK]  28MiB STANDARD data-d3e50159-e51e-4fa2-bf8f-2910355e7f16-2.parquet
+[2026-05-09 17:59:25 MSK]  28MiB STANDARD data-d3e50159-e51e-4fa2-bf8f-2910355e7f16-3.parquet
+[2026-05-09 18:00:22 MSK]  24MiB STANDARD data-d3e50159-e51e-4fa2-bf8f-2910355e7f16-4.parquet
+[2026-05-09 18:01:20 MSK]  24MiB STANDARD data-d3e50159-e51e-4fa2-bf8f-2910355e7f16-5.parquet
+[2026-05-09 18:01:56 MSK]  11MiB STANDARD data-d3e50159-e51e-4fa2-bf8f-2910355e7f16-6.parquet
+[ivkochkozharov@lang36.delta.sbrf.ru /home/ivkochkozharov]#  /opt/flink-ivkochkozharov/tpcds-data/mc  ls  -r ozone/paimon-b2c/stream_writebench_orc.db/bench_table/bucket-10/
+[2026-05-09 18:04:26 MSK]  28MiB STANDARD data-471ad278-3d0d-444d-9e1c-09f35cf5aed6-0.orc
+[2026-05-09 18:05:11 MSK]  26MiB STANDARD data-7c58b65a-176a-4131-a475-e16fba20710d-0.orc
+[2026-05-09 18:06:11 MSK]  28MiB STANDARD data-7c58b65a-176a-4131-a475-e16fba20710d-1.orc
+[2026-05-09 18:07:13 MSK]  28MiB STANDARD data-7c58b65a-176a-4131-a475-e16fba20710d-2.orc
+[2026-05-09 18:08:16 MSK]  28MiB STANDARD data-7c58b65a-176a-4131-a475-e16fba20710d-3.orc
+[2026-05-09 18:09:11 MSK]  26MiB STANDARD data-7c58b65a-176a-4131-a475-e16fba20710d-4.orc
+[2026-05-09 18:10:10 MSK]  25MiB STANDARD data-7c58b65a-176a-4131-a475-e16fba20710d-5.orc
+[2026-05-09 18:10:52 MSK]  13MiB STANDARD data-7c58b65a-176a-4131-a475-e16fba20710d-6.orc
+[2026-05-09 18:08:43 MSK]  28MiB STANDARD data-b9765a71-eb5d-44f9-b78d-6e6bda5b0dde-0.orc
+[ivkochkozharov@lang36.delta.sbrf.ru /home/ivkochkozharov]#  /opt/flink-ivkochkozharov/tpcds-data/mc  ls  -r ozone/paimon-b2c/stream_writebench_vortex.db/bench_table/bucket-10/
+[2026-05-09 17:47:17 MSK]  32MiB STANDARD data-8e204f89-e7e7-43fc-86d0-8a386b399c7b-0.vortex
+[2026-05-09 17:48:16 MSK]  31MiB STANDARD data-8e204f89-e7e7-43fc-86d0-8a386b399c7b-1.vortex
+[2026-05-09 17:49:15 MSK]  31MiB STANDARD data-8e204f89-e7e7-43fc-86d0-8a386b399c7b-2.vortex
+[2026-05-09 17:50:14 MSK]  30MiB STANDARD data-8e204f89-e7e7-43fc-86d0-8a386b399c7b-3.vortex
+[2026-05-09 17:51:16 MSK]  29MiB STANDARD data-8e204f89-e7e7-43fc-86d0-8a386b399c7b-4.vortex
+[2026-05-09 17:52:11 MSK]  22MiB STANDARD data-8e204f89-e7e7-43fc-86d0-8a386b399c7b-5.vortex
+[2026-05-09 17:52:38 MSK] 9.5MiB STANDARD data-8e204f89-e7e7-43fc-86d0-8a386b399c7b-6.vortex
+[2026-05-09 17:50:36 MSK]  32MiB STANDARD data-9063a284-095c-45dc-b99d-1bb4a0491e02-0.vortex
+[2026-05-09 17:46:00 MSK]  32MiB STANDARD data-afc533f0-4e68-4798-9a75-b4619fa854a5-0.vortex
+[ivkochkozharov@lang36.delta.sbrf.ru /home/ivkochkozharov]# 
+
 phase,format,trial,op,duration_ms,rows_written,throughput_rps,status
 WRITE_STREAM,vortex,1,INIT,40396,50000000,1237746,OK
 READ,vortex,1,DURING_UPDATE_S1_FULLSCAN_PROJ,48326,0,0,OK
