@@ -17,6 +17,40 @@ nohup make submit-streaming-writebench \
   > /tmp/streaming-wide-$TS.log 2>&1 &
 
 
+[ivkochkozharov@lang36.delta.sbrf.ru /home/ivkochkozharov]#  /opt/flink-ivkochkozharov/tpcds-data/mc  du  ozone/paimon-b2c/stream_writebench_vortex.db/bench_table/
+19GiB   1227 objects    paimon-b2c/stream_writebench_vortex.db/bench_table
+[ivkochkozharov@lang36.delta.sbrf.ru /home/ivkochkozharov]#  /opt/flink-ivkochkozharov/tpcds-data/mc  du  ozone/paimon-b2c/stream_writebench_parquet.db/bench_table/
+17GiB   1635 objects    paimon-b2c/stream_writebench_parquet.db/bench_table
+[ivkochkozharov@lang36.delta.sbrf.ru /home/ivkochkozharov]#  /opt/flink-ivkochkozharov/tpcds-data/mc  du  ozone/paimon-b2c/stream_writebench_orc.db/bench_table/
+18GiB   1431 objects    paimon-b2c/stream_writebench_orc.db/bench_table
+
+
+[ivkochkozharov@lang36.delta.sbrf.ru /home/ivkochkozharov]#  /opt/flink-ivkochkozharov/tpcds-data/mc  ls  -r ozone/paimon-b2c/stream_writebench_vortex.db/bench_table/bucket-13/
+[2026-05-11 01:26:09 MSK]  16MiB STANDARD data-3eaf9ed6-3cbd-4ef3-8c19-d40ef3370add-0.vortex
+[2026-05-11 01:30:03 MSK]  16MiB STANDARD data-3eaf9ed6-3cbd-4ef3-8c19-d40ef3370add-1.vortex
+[2026-05-11 01:34:02 MSK]  16MiB STANDARD data-3eaf9ed6-3cbd-4ef3-8c19-d40ef3370add-2.vortex
+[2026-05-11 01:36:21 MSK]  16MiB STANDARD data-3eaf9ed6-3cbd-4ef3-8c19-d40ef3370add-3.vortex
+[2026-05-11 01:21:43 MSK]  16MiB STANDARD data-457bf447-c0e1-4c85-8475-56812cb57f5e-0.vortex
+[2026-05-11 01:36:29 MSK]  16MiB STANDARD data-ea8959a8-77b7-41d0-bb86-d8d7e6223b45-0.vortex
+[ivkochkozharov@lang36.delta.sbrf.ru /home/ivkochkozharov]#  /opt/flink-ivkochkozharov/tpcds-data/mc  ls  -r ozone/paimon-b2c/stream_writebench_parquet.db/bench_table/bucket-13/
+[2026-05-11 01:49:27 MSK]  15MiB STANDARD data-521165e8-1c99-4a74-8637-af81448037ca-0.parquet
+[2026-05-11 01:41:08 MSK]  15MiB STANDARD data-bb761fa1-356c-403c-9a75-68e913bd0ac5-0.parquet
+[2026-05-11 01:45:10 MSK]  15MiB STANDARD data-bb761fa1-356c-403c-9a75-68e913bd0ac5-1.parquet
+[2026-05-11 01:49:06 MSK]  15MiB STANDARD data-bb761fa1-356c-403c-9a75-68e913bd0ac5-2.parquet
+[2026-05-11 01:52:56 MSK]  15MiB STANDARD data-bb761fa1-356c-403c-9a75-68e913bd0ac5-3.parquet
+[2026-05-11 01:52:59 MSK] 132KiB STANDARD data-bb761fa1-356c-403c-9a75-68e913bd0ac5-4.parquet
+[2026-05-11 01:38:06 MSK] 9.5MiB STANDARD data-d39d5d6c-960c-4974-bb6d-a7b9c1a61448-0.parquet
+[2026-05-11 01:38:11 MSK] 5.3MiB STANDARD data-d39d5d6c-960c-4974-bb6d-a7b9c1a61448-1.parquet
+[ivkochkozharov@lang36.delta.sbrf.ru /home/ivkochkozharov]#  /opt/flink-ivkochkozharov/tpcds-data/mc  ls  -r ozone/paimon-b2c/stream_writebench_orc.db/bench_table/bucket-13/
+[2026-05-11 02:10:05 MSK]  14MiB STANDARD data-2cd6f1f1-a673-4696-a131-50bba5124994-0.orc
+[2026-05-11 01:55:47 MSK]  14MiB STANDARD data-3fe5badc-f7e2-4e52-a789-5365e1e80bd2-0.orc
+[2026-05-11 01:57:52 MSK]  14MiB STANDARD data-fe74c2f1-a8fd-48dd-aaef-84c72dfa0639-0.orc
+[2026-05-11 02:02:03 MSK]  14MiB STANDARD data-fe74c2f1-a8fd-48dd-aaef-84c72dfa0639-1.orc
+[2026-05-11 02:05:54 MSK]  14MiB STANDARD data-fe74c2f1-a8fd-48dd-aaef-84c72dfa0639-2.orc
+[2026-05-11 02:09:57 MSK]  14MiB STANDARD data-fe74c2f1-a8fd-48dd-aaef-84c72dfa0639-3.orc
+[2026-05-11 02:10:20 MSK] 3.3MiB STANDARD data-fe74c2f1-a8fd-48dd-aaef-84c72dfa0639-4.orc
+[ivkochkozharov@lang36.delta.sbrf.ru /home/ivkochkozharov]# 
+
 phase,format,trial,op,duration_ms,rows_written,throughput_rps,status
 WRITE_STREAM,vortex,1,INIT,23406,50000000,2136204,OK
 READ,vortex,1,DURING_UPDATE_S1_FULLSCAN_PROJ,9180,0,0,OK
